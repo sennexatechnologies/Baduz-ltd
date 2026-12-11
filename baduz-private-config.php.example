@@ -1,0 +1,8 @@
+<?php
+// Copy to /home/CPANEL_USERNAME/baduz-private-config.php (one level ABOVE public_html).
+// Never upload this file into public_html or commit real credentials.
+return [
+    'RESEND_API_KEY' => 're_xxxxxxxxxxxxxxxxxxxxxxxxx',
+    'BADUZ_FROM_EMAIL' => 'Baduz Website <enquiries@baduz.co.ke>', // only after sender verification in Resend
+    'BADUZ_ENQUIRY_TO' => ['info@baduz.co.ke', 'enquiry@baduz.co.ke'],
+];
