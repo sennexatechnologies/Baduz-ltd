@@ -1,8 +1,9 @@
+
 ---
 deployment:
   tasks:
-    # Replace CPANEL_USERNAME with the actual cPanel account username.
-    # Build and commit dist/ before running the cPanel Git deployment.
     - export DEPLOYPATH=/home/baduzcok/public_html
+    - test -d "$DEPLOYPATH"
     - test -f dist/index.html
+    - test -d dist/assets
     - /bin/cp -a dist/. "$DEPLOYPATH/"

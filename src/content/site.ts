@@ -1,5 +1,5 @@
 import inventory from "./catalogue.json" with { type: "json" };
-import { confirmedDetails } from "./confirmed-details";
+import { confirmedDetails } from "./confirmed-details.ts";
 
 export type Status = "approved";
 export type Subtype = {
