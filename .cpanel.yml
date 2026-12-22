@@ -1,0 +1,9 @@
+
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/baduzcok/public_html
+    - test -d "$DEPLOYPATH"
+    - test -f dist/index.html
+    - test -d dist/assets
+    - /bin/cp -a dist/. "$DEPLOYPATH/"

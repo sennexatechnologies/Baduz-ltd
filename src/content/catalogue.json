@@ -1,0 +1,1753 @@
+[
+  {
+    "id": "actuators",
+    "slug": "actuators",
+    "name": "Actuators",
+    "description": "Explore different ways to control mechanical movement.",
+    "family": "Motion control",
+    "film": "actuators",
+    "shot": "linear piston travelling",
+    "order": 1,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "actuators:hydraulic",
+        "categoryId": "actuators",
+        "slug": "hydraulic",
+        "name": "Hydraulic",
+        "status": "approved"
+      },
+      {
+        "id": "actuators:pneumatic",
+        "categoryId": "actuators",
+        "slug": "pneumatic",
+        "name": "Pneumatic",
+        "status": "approved"
+      },
+      {
+        "id": "actuators:electrical",
+        "categoryId": "actuators",
+        "slug": "electrical",
+        "name": "Electrical",
+        "status": "approved"
+      },
+      {
+        "id": "actuators:thermal-or-magnetic",
+        "categoryId": "actuators",
+        "slug": "thermal-or-magnetic",
+        "name": "Thermal or Magnetic",
+        "status": "approved"
+      },
+      {
+        "id": "actuators:mechanical",
+        "categoryId": "actuators",
+        "slug": "mechanical",
+        "name": "Mechanical",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "seals-and-gaskets",
+    "slug": "seals-and-gaskets",
+    "name": "Seals and Gaskets",
+    "description": "Sealing families for equipment, assemblies and joints.",
+    "family": "Sealing components",
+    "film": "seals-and-gaskets",
+    "shot": "raking light across stacked seal profiles",
+    "order": 2,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "seals-and-gaskets:tc-oil-seals",
+        "categoryId": "seals-and-gaskets",
+        "slug": "tc-oil-seals",
+        "name": "TC Oil Seals",
+        "status": "approved"
+      },
+      {
+        "id": "seals-and-gaskets:o-rings-and-o-ring-cord",
+        "categoryId": "seals-and-gaskets",
+        "slug": "o-rings-and-o-ring-cord",
+        "name": "O-Rings and O-Ring Cord",
+        "status": "approved"
+      },
+      {
+        "id": "seals-and-gaskets:wiper-seals",
+        "categoryId": "seals-and-gaskets",
+        "slug": "wiper-seals",
+        "name": "Wiper Seals",
+        "status": "approved"
+      },
+      {
+        "id": "seals-and-gaskets:pneumatic-seals",
+        "categoryId": "seals-and-gaskets",
+        "slug": "pneumatic-seals",
+        "name": "Pneumatic Seals",
+        "status": "approved"
+      },
+      {
+        "id": "seals-and-gaskets:hydraulic-seals",
+        "categoryId": "seals-and-gaskets",
+        "slug": "hydraulic-seals",
+        "name": "Hydraulic Seals",
+        "status": "approved"
+      },
+      {
+        "id": "seals-and-gaskets:mechanical-seals",
+        "categoryId": "seals-and-gaskets",
+        "slug": "mechanical-seals",
+        "name": "Mechanical Seals",
+        "status": "approved"
+      },
+      {
+        "id": "seals-and-gaskets:gland-packing",
+        "categoryId": "seals-and-gaskets",
+        "slug": "gland-packing",
+        "name": "Gland Packing",
+        "status": "approved"
+      },
+      {
+        "id": "seals-and-gaskets:gasket-sheets",
+        "categoryId": "seals-and-gaskets",
+        "slug": "gasket-sheets",
+        "name": "Gasket Sheets",
+        "status": "approved"
+      },
+      {
+        "id": "seals-and-gaskets:custom-made-seals",
+        "categoryId": "seals-and-gaskets",
+        "slug": "custom-made-seals",
+        "name": "Custom-Made Seals",
+        "status": "approved"
+      },
+      {
+        "id": "seals-and-gaskets:seal-kits",
+        "categoryId": "seals-and-gaskets",
+        "slug": "seal-kits",
+        "name": "Seal Kits",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "valves-and-flow-control",
+    "slug": "valves-and-flow-control",
+    "name": "Valves and Flow Control",
+    "description": "Discover valve, manifold and flow-control families for industrial systems.",
+    "family": "Flow control",
+    "film": "valves-and-flow-control",
+    "shot": "macro push towards a stationary valve body, then a handle turning",
+    "order": 3,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "valves-and-flow-control:ball-valves",
+        "categoryId": "valves-and-flow-control",
+        "slug": "ball-valves",
+        "name": "Ball Valves",
+        "description": "A valve family that uses a rotating ball to open or close a flow path.",
+        "status": "approved"
+      },
+      {
+        "id": "valves-and-flow-control:butterfly-valves",
+        "categoryId": "valves-and-flow-control",
+        "slug": "butterfly-valves",
+        "name": "Butterfly Valves",
+        "description": "A valve family that regulates flow using a rotating disc.",
+        "status": "approved"
+      },
+      {
+        "id": "valves-and-flow-control:needle-valves",
+        "categoryId": "valves-and-flow-control",
+        "slug": "needle-valves",
+        "name": "Needle Valves",
+        "description": "A valve family that uses a tapered stem for fine flow adjustment.",
+        "status": "approved"
+      },
+      {
+        "id": "valves-and-flow-control:gate-valves",
+        "categoryId": "valves-and-flow-control",
+        "slug": "gate-valves",
+        "name": "Gate Valves",
+        "description": "A valve family that opens a flow path by lifting a gate.",
+        "status": "approved"
+      },
+      {
+        "id": "valves-and-flow-control:stainless-steel-valves",
+        "categoryId": "valves-and-flow-control",
+        "slug": "stainless-steel-valves",
+        "name": "Stainless Steel Valves",
+        "description": "Valve bodies made from stainless steel. Describe the medium and application in your enquiry.",
+        "status": "approved"
+      },
+      {
+        "id": "valves-and-flow-control:solenoid-valves",
+        "categoryId": "valves-and-flow-control",
+        "slug": "solenoid-valves",
+        "name": "Solenoid Valves",
+        "description": "Valves actuated by an electromagnetic solenoid.",
+        "status": "approved"
+      },
+      {
+        "id": "valves-and-flow-control:pressure-control-systems",
+        "categoryId": "valves-and-flow-control",
+        "slug": "pressure-control-systems",
+        "name": "Pressure Control Systems",
+        "description": "Component families used to manage pressure in a system.",
+        "status": "approved"
+      },
+      {
+        "id": "valves-and-flow-control:proportional-controls",
+        "categoryId": "valves-and-flow-control",
+        "slug": "proportional-controls",
+        "name": "Proportional Controls",
+        "description": "Controls that adjust a system output in proportion to an input signal.",
+        "status": "approved"
+      },
+      {
+        "id": "valves-and-flow-control:valve-bases-and-manifolds",
+        "categoryId": "valves-and-flow-control",
+        "slug": "valve-bases-and-manifolds",
+        "name": "Valve Bases and Manifolds",
+        "description": "Mounting and distribution assemblies for valve circuits.",
+        "status": "approved"
+      },
+      {
+        "id": "valves-and-flow-control:flow-meters-and-gauges",
+        "categoryId": "valves-and-flow-control",
+        "slug": "flow-meters-and-gauges",
+        "name": "Flow Meters and Gauges",
+        "description": "Instrument families for observing and measuring flow.",
+        "status": "approved"
+      },
+      {
+        "id": "valves-and-flow-control:manual-and-mechanical-valves",
+        "categoryId": "valves-and-flow-control",
+        "slug": "manual-and-mechanical-valves",
+        "name": "Manual and Mechanical Valves",
+        "description": "Valves operated directly by hand or by a mechanical action.",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "lifting-equipment",
+    "slug": "lifting-equipment",
+    "name": "Lifting Equipment",
+    "description": "Equipment families for lifting, rigging and load restraint.",
+    "family": "Handling and safety",
+    "film": "lifting-equipment",
+    "shot": "lateral move along a chain to its lifting hook",
+    "order": 4,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "lifting-equipment:chains-and-hooks",
+        "categoryId": "lifting-equipment",
+        "slug": "chains-and-hooks",
+        "name": "Chains and Hooks",
+        "status": "approved"
+      },
+      {
+        "id": "lifting-equipment:chain-slings",
+        "categoryId": "lifting-equipment",
+        "slug": "chain-slings",
+        "name": "Chain Slings",
+        "status": "approved"
+      },
+      {
+        "id": "lifting-equipment:steel-wire-ropes",
+        "categoryId": "lifting-equipment",
+        "slug": "steel-wire-ropes",
+        "name": "Steel Wire Ropes",
+        "status": "approved"
+      },
+      {
+        "id": "lifting-equipment:flat-webbing-slings",
+        "categoryId": "lifting-equipment",
+        "slug": "flat-webbing-slings",
+        "name": "Flat Webbing Slings",
+        "status": "approved"
+      },
+      {
+        "id": "lifting-equipment:eye-bolts-and-load-rings",
+        "categoryId": "lifting-equipment",
+        "slug": "eye-bolts-and-load-rings",
+        "name": "Eye Bolts and Load Rings",
+        "status": "approved"
+      },
+      {
+        "id": "lifting-equipment:turnbuckles-and-shackles",
+        "categoryId": "lifting-equipment",
+        "slug": "turnbuckles-and-shackles",
+        "name": "Turnbuckles and Shackles",
+        "status": "approved"
+      },
+      {
+        "id": "lifting-equipment:chain-blocks-and-hoists",
+        "categoryId": "lifting-equipment",
+        "slug": "chain-blocks-and-hoists",
+        "name": "Chain Blocks and Hoists",
+        "status": "approved"
+      },
+      {
+        "id": "lifting-equipment:winches-and-jacks",
+        "categoryId": "lifting-equipment",
+        "slug": "winches-and-jacks",
+        "name": "Winches and Jacks",
+        "status": "approved"
+      },
+      {
+        "id": "lifting-equipment:girder-trolleys-and-clamps",
+        "categoryId": "lifting-equipment",
+        "slug": "girder-trolleys-and-clamps",
+        "name": "Girder Trolleys and Clamps",
+        "status": "approved"
+      },
+      {
+        "id": "lifting-equipment:load-restraints-and-tie-downs",
+        "categoryId": "lifting-equipment",
+        "slug": "load-restraints-and-tie-downs",
+        "name": "Load Restraints and Tie Downs",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "shafts",
+    "slug": "shafts",
+    "name": "Shafts",
+    "description": "Browse shaft families for power transmission, motors and mechanical assemblies.",
+    "family": "Motion control",
+    "film": "shafts",
+    "shot": "tracking shot along the splines of a machined shaft",
+    "order": 5,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "shafts:boron-steel-shafts",
+        "categoryId": "shafts",
+        "slug": "boron-steel-shafts",
+        "name": "Boron Steel Shafts",
+        "family": "Materials and manufacture",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:forged-motor-shafts",
+        "categoryId": "shafts",
+        "slug": "forged-motor-shafts",
+        "name": "Forged Motor Shafts",
+        "family": "Motors and generators",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:output-motor-shafts",
+        "categoryId": "shafts",
+        "slug": "output-motor-shafts",
+        "name": "Output Motor Shafts",
+        "family": "Motors and generators",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:shaft-collars",
+        "categoryId": "shafts",
+        "slug": "shaft-collars",
+        "name": "Shaft Collars",
+        "family": "Specialised shafts",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:bevel-gear-shafts",
+        "categoryId": "shafts",
+        "slug": "bevel-gear-shafts",
+        "name": "Bevel Gear Shafts",
+        "family": "Transmission and drive",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:knurled-motor-shafts",
+        "categoryId": "shafts",
+        "slug": "knurled-motor-shafts",
+        "name": "Knurled Motor Shafts",
+        "family": "Motors and generators",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:involute-spline-shafts",
+        "categoryId": "shafts",
+        "slug": "involute-spline-shafts",
+        "name": "Involute Spline Shafts",
+        "family": "Transmission and drive",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:plunger-shafts",
+        "categoryId": "shafts",
+        "slug": "plunger-shafts",
+        "name": "Plunger Shafts",
+        "family": "Specialised shafts",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:aspirator-shafts",
+        "categoryId": "shafts",
+        "slug": "aspirator-shafts",
+        "name": "Aspirator Shafts",
+        "family": "Specialised shafts",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:tapered-shafts",
+        "categoryId": "shafts",
+        "slug": "tapered-shafts",
+        "name": "Tapered Shafts",
+        "family": "Specialised shafts",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:piston-rod-shafts",
+        "categoryId": "shafts",
+        "slug": "piston-rod-shafts",
+        "name": "Piston Rod Shafts",
+        "family": "Specialised shafts",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:generator-shaft-assemblies",
+        "categoryId": "shafts",
+        "slug": "generator-shaft-assemblies",
+        "name": "Generator Shaft Assemblies",
+        "family": "Motors and generators",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:stainless-steel-shafts",
+        "categoryId": "shafts",
+        "slug": "stainless-steel-shafts",
+        "name": "Stainless Steel Shafts",
+        "family": "Materials and manufacture",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:steering-control-shafts",
+        "categoryId": "shafts",
+        "slug": "steering-control-shafts",
+        "name": "Steering Control Shafts",
+        "family": "Specialised shafts",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:input-shafts",
+        "categoryId": "shafts",
+        "slug": "input-shafts",
+        "name": "Input Shafts",
+        "family": "Transmission and drive",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:clutch-shafts",
+        "categoryId": "shafts",
+        "slug": "clutch-shafts",
+        "name": "Clutch Shafts",
+        "family": "Transmission and drive",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:hollow-output-shafts",
+        "categoryId": "shafts",
+        "slug": "hollow-output-shafts",
+        "name": "Hollow Output Shafts",
+        "family": "Transmission and drive",
+        "status": "approved"
+      },
+      {
+        "id": "shafts:main-drive-shafts",
+        "categoryId": "shafts",
+        "slug": "main-drive-shafts",
+        "name": "Main Drive Shafts",
+        "family": "Transmission and drive",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "fittings",
+    "slug": "fittings",
+    "name": "Fittings",
+    "description": "Explore connection and joint families for piping and fluid systems.",
+    "family": "Flow control",
+    "film": "fittings",
+    "shot": "rack focus from a threaded elbow to a flange",
+    "order": 6,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "fittings:flanges",
+        "categoryId": "fittings",
+        "slug": "flanges",
+        "name": "Flanges",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:female-fittings",
+        "categoryId": "fittings",
+        "slug": "female-fittings",
+        "name": "Female Fittings",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:male-fittings",
+        "categoryId": "fittings",
+        "slug": "male-fittings",
+        "name": "Male Fittings",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:elbows",
+        "categoryId": "fittings",
+        "slug": "elbows",
+        "name": "Elbows",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:tees-and-crosses",
+        "categoryId": "fittings",
+        "slug": "tees-and-crosses",
+        "name": "Tees and Crosses",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:unions",
+        "categoryId": "fittings",
+        "slug": "unions",
+        "name": "Unions",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:bulkheads",
+        "categoryId": "fittings",
+        "slug": "bulkheads",
+        "name": "Bulkheads",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:caps-and-plugs",
+        "categoryId": "fittings",
+        "slug": "caps-and-plugs",
+        "name": "Caps and Plugs",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:valves",
+        "categoryId": "fittings",
+        "slug": "valves",
+        "name": "Valves",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:banjo-couplings",
+        "categoryId": "fittings",
+        "slug": "banjo-couplings",
+        "name": "Banjo Couplings",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:adaptors",
+        "categoryId": "fittings",
+        "slug": "adaptors",
+        "name": "Adaptors",
+        "status": "approved"
+      },
+      {
+        "id": "fittings:swage-nipples",
+        "categoryId": "fittings",
+        "slug": "swage-nipples",
+        "name": "Swage Nipples",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "industrial-ceramics",
+    "slug": "industrial-ceramics",
+    "name": "Industrial Ceramics",
+    "description": "Ceramic families for insulation, processing and wear applications.",
+    "family": "Specialist equipment",
+    "film": "industrial-ceramics",
+    "shot": "slow arc around ceramic insulators and rings",
+    "order": 7,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "industrial-ceramics:thermal-insulators",
+        "categoryId": "industrial-ceramics",
+        "slug": "thermal-insulators",
+        "name": "Thermal Insulators",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-ceramics:chemical-process-products",
+        "categoryId": "industrial-ceramics",
+        "slug": "chemical-process-products",
+        "name": "Chemical Process Products",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-ceramics:grinding-deburring-and-polishing-media",
+        "categoryId": "industrial-ceramics",
+        "slug": "grinding-deburring-and-polishing-media",
+        "name": "Grinding, Deburring and Polishing Media",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-ceramics:electrical-insulators",
+        "categoryId": "industrial-ceramics",
+        "slug": "electrical-insulators",
+        "name": "Electrical Insulators",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-ceramics:kiln-furniture-and-arc-chutes",
+        "categoryId": "industrial-ceramics",
+        "slug": "kiln-furniture-and-arc-chutes",
+        "name": "Kiln Furniture and Arc Chutes",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-ceramics:foundry-process-products",
+        "categoryId": "industrial-ceramics",
+        "slug": "foundry-process-products",
+        "name": "Foundry Process Products",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-ceramics:structural-and-precast-products",
+        "categoryId": "industrial-ceramics",
+        "slug": "structural-and-precast-products",
+        "name": "Structural and Precast Products",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-ceramics:wear-limiting-liners",
+        "categoryId": "industrial-ceramics",
+        "slug": "wear-limiting-liners",
+        "name": "Wear-Limiting Liners",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-ceramics:specialty-insulators",
+        "categoryId": "industrial-ceramics",
+        "slug": "specialty-insulators",
+        "name": "Specialty Insulators",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "safety-gear",
+    "slug": "safety-gear",
+    "name": "Safety Gear",
+    "description": "Personal protection and safety equipment families for industrial settings.",
+    "family": "Handling and safety",
+    "film": "safety-gear",
+    "shot": "tabletop glide from a helmet to gloves and eyewear",
+    "order": 8,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "safety-gear:general-safety-equipment",
+        "categoryId": "safety-gear",
+        "slug": "general-safety-equipment",
+        "name": "General Safety Equipment",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:safety-boots",
+        "categoryId": "safety-gear",
+        "slug": "safety-boots",
+        "name": "Safety Boots",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:protective-workwear",
+        "categoryId": "safety-gear",
+        "slug": "protective-workwear",
+        "name": "Protective Workwear",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:head-protection",
+        "categoryId": "safety-gear",
+        "slug": "head-protection",
+        "name": "Head Protection",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:hearing-protection",
+        "categoryId": "safety-gear",
+        "slug": "hearing-protection",
+        "name": "Hearing Protection",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:safety-glasses",
+        "categoryId": "safety-gear",
+        "slug": "safety-glasses",
+        "name": "Safety Glasses",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:safety-goggles",
+        "categoryId": "safety-gear",
+        "slug": "safety-goggles",
+        "name": "Safety Goggles",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:face-shields",
+        "categoryId": "safety-gear",
+        "slug": "face-shields",
+        "name": "Face Shields",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:safety-gloves",
+        "categoryId": "safety-gear",
+        "slug": "safety-gloves",
+        "name": "Safety Gloves",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:sun-protection",
+        "categoryId": "safety-gear",
+        "slug": "sun-protection",
+        "name": "Sun Protection",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:respirators",
+        "categoryId": "safety-gear",
+        "slug": "respirators",
+        "name": "Respirators",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:high-visibility-clothing",
+        "categoryId": "safety-gear",
+        "slug": "high-visibility-clothing",
+        "name": "High-Visibility Clothing",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:safety-vests",
+        "categoryId": "safety-gear",
+        "slug": "safety-vests",
+        "name": "Safety Vests",
+        "status": "approved"
+      },
+      {
+        "id": "safety-gear:safety-signs",
+        "categoryId": "safety-gear",
+        "slug": "safety-signs",
+        "name": "Safety Signs",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "water-meters",
+    "slug": "water-meters",
+    "name": "Water Meters",
+    "description": "Browse residential and industrial water-meter families.",
+    "family": "Measurement",
+    "film": "water-meters",
+    "shot": "close push across a meter body to its register",
+    "order": 9,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "water-meters:single-jet",
+        "categoryId": "water-meters",
+        "slug": "single-jet",
+        "name": "Single Jet",
+        "family": "Residential",
+        "status": "approved"
+      },
+      {
+        "id": "water-meters:multi-jet",
+        "categoryId": "water-meters",
+        "slug": "multi-jet",
+        "name": "Multi Jet",
+        "family": "Residential",
+        "status": "approved"
+      },
+      {
+        "id": "water-meters:woltmann-type-water-meters",
+        "categoryId": "water-meters",
+        "slug": "woltmann-type-water-meters",
+        "name": "Woltmann-Type Water Meters",
+        "family": "Industrial",
+        "status": "approved"
+      },
+      {
+        "id": "water-meters:tangential-irrigation-type-meters",
+        "categoryId": "water-meters",
+        "slug": "tangential-irrigation-type-meters",
+        "name": "Tangential/Irrigation-Type Meters",
+        "family": "Industrial",
+        "status": "approved"
+      },
+      {
+        "id": "water-meters:electromagnetic-flow-meters",
+        "categoryId": "water-meters",
+        "slug": "electromagnetic-flow-meters",
+        "name": "Electromagnetic Flow Meters",
+        "family": "Industrial",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "boiler-spares",
+    "slug": "boiler-spares",
+    "name": "Boiler Spares",
+    "description": "Explore component families for boiler maintenance enquiries.",
+    "family": "Flow control",
+    "film": "boiler-spares",
+    "shot": "slow slide across grouped boiler components",
+    "order": 10,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "boiler-spares:o-rings",
+        "categoryId": "boiler-spares",
+        "slug": "o-rings",
+        "name": "O-Rings",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:acoustic-shrouds",
+        "categoryId": "boiler-spares",
+        "slug": "acoustic-shrouds",
+        "name": "Acoustic Shrouds",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:air-inlet",
+        "categoryId": "boiler-spares",
+        "slug": "air-inlet",
+        "name": "Air Inlet",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:brush",
+        "categoryId": "boiler-spares",
+        "slug": "brush",
+        "name": "Brush",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:cable-and-cable-fittings",
+        "categoryId": "boiler-spares",
+        "slug": "cable-and-cable-fittings",
+        "name": "Cable and Cable Fittings",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:casing-fan-assembly",
+        "categoryId": "boiler-spares",
+        "slug": "casing-fan-assembly",
+        "name": "Casing Fan Assembly",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:contactor-fuses",
+        "categoryId": "boiler-spares",
+        "slug": "contactor-fuses",
+        "name": "Contactor/Fuses",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:control-boxes",
+        "categoryId": "boiler-spares",
+        "slug": "control-boxes",
+        "name": "Control Boxes",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:control-packs",
+        "categoryId": "boiler-spares",
+        "slug": "control-packs",
+        "name": "Control Packs",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:diffusers",
+        "categoryId": "boiler-spares",
+        "slug": "diffusers",
+        "name": "Diffusers",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:ductings",
+        "categoryId": "boiler-spares",
+        "slug": "ductings",
+        "name": "Ductings",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:governors-regulators",
+        "categoryId": "boiler-spares",
+        "slug": "governors-regulators",
+        "name": "Governors/Regulators",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:gas-boosters",
+        "categoryId": "boiler-spares",
+        "slug": "gas-boosters",
+        "name": "Gas Boosters",
+        "status": "approved"
+      },
+      {
+        "id": "boiler-spares:gas-trains",
+        "categoryId": "boiler-spares",
+        "slug": "gas-trains",
+        "name": "Gas Trains",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "steam-fittings",
+    "slug": "steam-fittings",
+    "name": "Steam Fittings",
+    "description": "Steam traps, valves and condensate system component families.",
+    "family": "Flow control",
+    "film": "steam-fittings",
+    "shot": "shallow-focus sweep over trap bodies and fittings",
+    "order": 11,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "steam-fittings:bimetallic-superheat-steam-traps",
+        "categoryId": "steam-fittings",
+        "slug": "bimetallic-superheat-steam-traps",
+        "name": "Bimetallic Superheat Steam Traps",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:clean-steam-thermostatic-traps",
+        "categoryId": "steam-fittings",
+        "slug": "clean-steam-thermostatic-traps",
+        "name": "Clean Steam Thermostatic Traps",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:disc-steam-traps",
+        "categoryId": "steam-fittings",
+        "slug": "disc-steam-traps",
+        "name": "Disc Steam Traps",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:dual-orifice-steam-traps",
+        "categoryId": "steam-fittings",
+        "slug": "dual-orifice-steam-traps",
+        "name": "Dual Orifice Steam Traps",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:float-and-thermostatic-steam-traps",
+        "categoryId": "steam-fittings",
+        "slug": "float-and-thermostatic-steam-traps",
+        "name": "Float and Thermostatic Steam Traps",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:inverted-bucket-steam-traps",
+        "categoryId": "steam-fittings",
+        "slug": "inverted-bucket-steam-traps",
+        "name": "Inverted Bucket Steam Traps",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:radiator-traps",
+        "categoryId": "steam-fittings",
+        "slug": "radiator-traps",
+        "name": "Radiator Traps",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:thermostatic-steam-traps",
+        "categoryId": "steam-fittings",
+        "slug": "thermostatic-steam-traps",
+        "name": "Thermostatic Steam Traps",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:thermostatic-wafer-steam-traps",
+        "categoryId": "steam-fittings",
+        "slug": "thermostatic-wafer-steam-traps",
+        "name": "Thermostatic Wafer Steam Traps",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:trap-valve-stations",
+        "categoryId": "steam-fittings",
+        "slug": "trap-valve-stations",
+        "name": "Trap Valve Stations",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:steam-distribution-manifolds",
+        "categoryId": "steam-fittings",
+        "slug": "steam-distribution-manifolds",
+        "name": "Steam Distribution Manifolds",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:condensate-collection-assemblies",
+        "categoryId": "steam-fittings",
+        "slug": "condensate-collection-assemblies",
+        "name": "Condensate Collection Assemblies",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:thermostatic-drain-valves",
+        "categoryId": "steam-fittings",
+        "slug": "thermostatic-drain-valves",
+        "name": "Thermostatic Drain Valves",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:thermostatic-isolation-valves",
+        "categoryId": "steam-fittings",
+        "slug": "thermostatic-isolation-valves",
+        "name": "Thermostatic Isolation Valves",
+        "status": "approved"
+      },
+      {
+        "id": "steam-fittings:automatic-differential-condensate-controllers",
+        "categoryId": "steam-fittings",
+        "slug": "automatic-differential-condensate-controllers",
+        "name": "Automatic Differential Condensate Controllers",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "wire-ropes",
+    "slug": "wire-ropes",
+    "name": "Wire Ropes",
+    "description": "Rope and fitting families for lifting and engineering enquiries.",
+    "family": "Handling and safety",
+    "film": "wire-ropes",
+    "shot": "lateral macro movement across braided wire strands",
+    "order": 12,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "wire-ropes:wire-rope-fittings",
+        "categoryId": "wire-ropes",
+        "slug": "wire-rope-fittings",
+        "name": "Wire Rope Fittings",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:steering-wire",
+        "categoryId": "wire-ropes",
+        "slug": "steering-wire",
+        "name": "Steering Wire",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:wire-rope-slings",
+        "categoryId": "wire-ropes",
+        "slug": "wire-rope-slings",
+        "name": "Wire Rope Slings",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:metric-crane-ropes",
+        "categoryId": "wire-ropes",
+        "slug": "metric-crane-ropes",
+        "name": "Metric Crane Ropes",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:fibre-rope",
+        "categoryId": "wire-ropes",
+        "slug": "fibre-rope",
+        "name": "Fibre Rope",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:g-i-wire-rope",
+        "categoryId": "wire-ropes",
+        "slug": "g-i-wire-rope",
+        "name": "G.I. Wire Rope",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:high-tensile-steel-wire",
+        "categoryId": "wire-ropes",
+        "slug": "high-tensile-steel-wire",
+        "name": "High-Tensile Steel Wire",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:stainless-steel-wire-strands",
+        "categoryId": "wire-ropes",
+        "slug": "stainless-steel-wire-strands",
+        "name": "Stainless Steel Wire Strands",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:stainless-steel-ropes",
+        "categoryId": "wire-ropes",
+        "slug": "stainless-steel-ropes",
+        "name": "Stainless Steel Ropes",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:oil-drilling-ropes",
+        "categoryId": "wire-ropes",
+        "slug": "oil-drilling-ropes",
+        "name": "Oil Drilling Ropes",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:specialised-wire-rope",
+        "categoryId": "wire-ropes",
+        "slug": "specialised-wire-rope",
+        "name": "Specialised Wire Rope",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:surface-and-underground-mining-ropes",
+        "categoryId": "wire-ropes",
+        "slug": "surface-and-underground-mining-ropes",
+        "name": "Surface and Underground Mining Ropes",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:galvanised-steel-wire-and-rope",
+        "categoryId": "wire-ropes",
+        "slug": "galvanised-steel-wire-and-rope",
+        "name": "Galvanised Steel Wire and Rope",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:general-engineering-ropes",
+        "categoryId": "wire-ropes",
+        "slug": "general-engineering-ropes",
+        "name": "General Engineering Ropes",
+        "status": "approved"
+      },
+      {
+        "id": "wire-ropes:rotation-resistant-ropes",
+        "categoryId": "wire-ropes",
+        "slug": "rotation-resistant-ropes",
+        "name": "Rotation-Resistant Ropes",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "pressure-gauges",
+    "slug": "pressure-gauges",
+    "name": "Pressure Gauges",
+    "description": "Browse pressure measurement and calibration equipment families.",
+    "family": "Measurement",
+    "film": "pressure-gauges",
+    "shot": "controlled rack focus from a dial to its connection",
+    "order": 13,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "pressure-gauges:stainless-steel-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "stainless-steel-gauges",
+        "name": "Stainless Steel Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:switch-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "switch-gauges",
+        "name": "Switch Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:refrigeration-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "refrigeration-gauges",
+        "name": "Refrigeration Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:sanitary-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "sanitary-gauges",
+        "name": "Sanitary Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:general-service-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "general-service-gauges",
+        "name": "General Service Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:process-and-differential-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "process-and-differential-gauges",
+        "name": "Process and Differential Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:digital-pressure-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "digital-pressure-gauges",
+        "name": "Digital Pressure Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:commercial-grade-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "commercial-grade-gauges",
+        "name": "Commercial Grade Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:low-pressure-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "low-pressure-gauges",
+        "name": "Low Pressure Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:liquid-filled-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "liquid-filled-gauges",
+        "name": "Liquid-Filled Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:precision-test-gauges",
+        "categoryId": "pressure-gauges",
+        "slug": "precision-test-gauges",
+        "name": "Precision Test Gauges",
+        "status": "approved"
+      },
+      {
+        "id": "pressure-gauges:gauge-calibrators",
+        "categoryId": "pressure-gauges",
+        "slug": "gauge-calibrators",
+        "name": "Gauge Calibrators",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "surveying-equipment",
+    "slug": "surveying-equipment",
+    "name": "Surveying Equipment",
+    "description": "Instrument and accessory families for surveying and site measurement.",
+    "family": "Measurement",
+    "film": "surveying-equipment",
+    "shot": "short orbit around a surveying instrument on its tripod",
+    "order": 14,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "surveying-equipment:theodolites",
+        "categoryId": "surveying-equipment",
+        "slug": "theodolites",
+        "name": "Theodolites",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:electronic-theodolites",
+        "categoryId": "surveying-equipment",
+        "slug": "electronic-theodolites",
+        "name": "Electronic Theodolites",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:total-stations",
+        "categoryId": "surveying-equipment",
+        "slug": "total-stations",
+        "name": "Total Stations",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:transit-equipment",
+        "categoryId": "surveying-equipment",
+        "slug": "transit-equipment",
+        "name": "Transit Equipment",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:dumpy-levels",
+        "categoryId": "surveying-equipment",
+        "slug": "dumpy-levels",
+        "name": "Dumpy Levels",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:alidades",
+        "categoryId": "surveying-equipment",
+        "slug": "alidades",
+        "name": "Alidades",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:plane-tables",
+        "categoryId": "surveying-equipment",
+        "slug": "plane-tables",
+        "name": "Plane Tables",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:measuring-tapes",
+        "categoryId": "surveying-equipment",
+        "slug": "measuring-tapes",
+        "name": "Measuring Tapes",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:surveyors-chains",
+        "categoryId": "surveying-equipment",
+        "slug": "surveyors-chains",
+        "name": "Surveyor's Chains",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:ranging-rods",
+        "categoryId": "surveying-equipment",
+        "slug": "ranging-rods",
+        "name": "Ranging Rods",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:tachymeters",
+        "categoryId": "surveying-equipment",
+        "slug": "tachymeters",
+        "name": "Tachymeters",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:gyro-theodolites",
+        "categoryId": "surveying-equipment",
+        "slug": "gyro-theodolites",
+        "name": "Gyro-Theodolites",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:robotic-theodolites",
+        "categoryId": "surveying-equipment",
+        "slug": "robotic-theodolites",
+        "name": "Robotic Theodolites",
+        "status": "approved"
+      },
+      {
+        "id": "surveying-equipment:construction-theodolites",
+        "categoryId": "surveying-equipment",
+        "slug": "construction-theodolites",
+        "name": "Construction Theodolites",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "wheels-and-castors",
+    "slug": "wheels-and-castors",
+    "name": "Wheels and Castors",
+    "description": "Wheel and castor families for moving and positioning equipment.",
+    "family": "Motion control",
+    "film": "wheels-and-castors",
+    "shot": "low tracking shot alongside a slowly rolling castor",
+    "order": 15,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "wheels-and-castors:heavy-duty-castors",
+        "categoryId": "wheels-and-castors",
+        "slug": "heavy-duty-castors",
+        "name": "Heavy-Duty Castors",
+        "status": "approved"
+      },
+      {
+        "id": "wheels-and-castors:stainless-steel-castors",
+        "categoryId": "wheels-and-castors",
+        "slug": "stainless-steel-castors",
+        "name": "Stainless Steel Castors",
+        "status": "approved"
+      },
+      {
+        "id": "wheels-and-castors:pneumatic-castors",
+        "categoryId": "wheels-and-castors",
+        "slug": "pneumatic-castors",
+        "name": "Pneumatic Castors",
+        "status": "approved"
+      },
+      {
+        "id": "wheels-and-castors:spring-loaded-castors",
+        "categoryId": "wheels-and-castors",
+        "slug": "spring-loaded-castors",
+        "name": "Spring-Loaded Castors",
+        "status": "approved"
+      },
+      {
+        "id": "wheels-and-castors:high-temperature-wheels",
+        "categoryId": "wheels-and-castors",
+        "slug": "high-temperature-wheels",
+        "name": "High-Temperature Wheels",
+        "status": "approved"
+      },
+      {
+        "id": "wheels-and-castors:gate-track-wheels",
+        "categoryId": "wheels-and-castors",
+        "slug": "gate-track-wheels",
+        "name": "Gate Track Wheels",
+        "status": "approved"
+      },
+      {
+        "id": "wheels-and-castors:cast-iron-wheels",
+        "categoryId": "wheels-and-castors",
+        "slug": "cast-iron-wheels",
+        "name": "Cast-Iron Wheels",
+        "status": "approved"
+      },
+      {
+        "id": "wheels-and-castors:nylon-wheels",
+        "categoryId": "wheels-and-castors",
+        "slug": "nylon-wheels",
+        "name": "Nylon Wheels",
+        "status": "approved"
+      },
+      {
+        "id": "wheels-and-castors:rubber-wheels",
+        "categoryId": "wheels-and-castors",
+        "slug": "rubber-wheels",
+        "name": "Rubber Wheels",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "motors-and-gearboxes",
+    "slug": "motors-and-gearboxes",
+    "name": "Motors and Gearboxes",
+    "description": "Browse industrial motor, drive and gearbox families.",
+    "family": "Motion control",
+    "film": "motors-and-gearboxes",
+    "shot": "slow orbit following a motor housing and gearbox",
+    "order": 16,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "motors-and-gearboxes:ac-and-dc-motors",
+        "categoryId": "motors-and-gearboxes",
+        "slug": "ac-and-dc-motors",
+        "name": "AC and DC Motors",
+        "status": "approved"
+      },
+      {
+        "id": "motors-and-gearboxes:single-and-three-phase-motors",
+        "categoryId": "motors-and-gearboxes",
+        "slug": "single-and-three-phase-motors",
+        "name": "Single and Three-Phase Motors",
+        "status": "approved"
+      },
+      {
+        "id": "motors-and-gearboxes:servomotors",
+        "categoryId": "motors-and-gearboxes",
+        "slug": "servomotors",
+        "name": "Servomotors",
+        "status": "approved"
+      },
+      {
+        "id": "motors-and-gearboxes:stainless-steel-motors",
+        "categoryId": "motors-and-gearboxes",
+        "slug": "stainless-steel-motors",
+        "name": "Stainless Steel Motors",
+        "status": "approved"
+      },
+      {
+        "id": "motors-and-gearboxes:induction-motors",
+        "categoryId": "motors-and-gearboxes",
+        "slug": "induction-motors",
+        "name": "Induction Motors",
+        "status": "approved"
+      },
+      {
+        "id": "motors-and-gearboxes:frequency-inverters",
+        "categoryId": "motors-and-gearboxes",
+        "slug": "frequency-inverters",
+        "name": "Frequency Inverters",
+        "status": "approved"
+      },
+      {
+        "id": "motors-and-gearboxes:speed-variators",
+        "categoryId": "motors-and-gearboxes",
+        "slug": "speed-variators",
+        "name": "Speed Variators",
+        "status": "approved"
+      },
+      {
+        "id": "motors-and-gearboxes:worm-gear-motors",
+        "categoryId": "motors-and-gearboxes",
+        "slug": "worm-gear-motors",
+        "name": "Worm Gear Motors",
+        "status": "approved"
+      },
+      {
+        "id": "motors-and-gearboxes:helical-gear-motors",
+        "categoryId": "motors-and-gearboxes",
+        "slug": "helical-gear-motors",
+        "name": "Helical Gear Motors",
+        "status": "approved"
+      },
+      {
+        "id": "motors-and-gearboxes:planetary-drives",
+        "categoryId": "motors-and-gearboxes",
+        "slug": "planetary-drives",
+        "name": "Planetary Drives",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "industrial-tools",
+    "slug": "industrial-tools",
+    "name": "Industrial Tools",
+    "description": "Hand and powered tool families for industrial work.",
+    "family": "Specialist equipment",
+    "film": "industrial-tools",
+    "shot": "overhead slide across an arranged set of tools",
+    "order": 17,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "industrial-tools:cordless-drills-and-drivers",
+        "categoryId": "industrial-tools",
+        "slug": "cordless-drills-and-drivers",
+        "name": "Cordless Drills and Drivers",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:drills",
+        "categoryId": "industrial-tools",
+        "slug": "drills",
+        "name": "Drills",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:angle-grinders",
+        "categoryId": "industrial-tools",
+        "slug": "angle-grinders",
+        "name": "Angle Grinders",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:pliers-and-snips",
+        "categoryId": "industrial-tools",
+        "slug": "pliers-and-snips",
+        "name": "Pliers and Snips",
+        "family": "Manual tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:jigsaws",
+        "categoryId": "industrial-tools",
+        "slug": "jigsaws",
+        "name": "Jigsaws",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:spirit-levels",
+        "categoryId": "industrial-tools",
+        "slug": "spirit-levels",
+        "name": "Spirit Levels",
+        "family": "Manual tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:screwdrivers",
+        "categoryId": "industrial-tools",
+        "slug": "screwdrivers",
+        "name": "Screwdrivers",
+        "family": "Manual tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:nail-guns",
+        "categoryId": "industrial-tools",
+        "slug": "nail-guns",
+        "name": "Nail Guns",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:routers-and-trimmers",
+        "categoryId": "industrial-tools",
+        "slug": "routers-and-trimmers",
+        "name": "Routers and Trimmers",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:sanders",
+        "categoryId": "industrial-tools",
+        "slug": "sanders",
+        "name": "Sanders",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:saws",
+        "categoryId": "industrial-tools",
+        "slug": "saws",
+        "name": "Saws",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:planers",
+        "categoryId": "industrial-tools",
+        "slug": "planers",
+        "name": "Planers",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:chisels",
+        "categoryId": "industrial-tools",
+        "slug": "chisels",
+        "name": "Chisels",
+        "family": "Manual tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:portable-metal-cutting-machines",
+        "categoryId": "industrial-tools",
+        "slug": "portable-metal-cutting-machines",
+        "name": "Portable Metal-Cutting Machines",
+        "family": "Metalworking",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:magnetic-drilling-machines",
+        "categoryId": "industrial-tools",
+        "slug": "magnetic-drilling-machines",
+        "name": "Magnetic Drilling Machines",
+        "family": "Metalworking",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:metal-finishing-machines",
+        "categoryId": "industrial-tools",
+        "slug": "metal-finishing-machines",
+        "name": "Metal-Finishing Machines",
+        "family": "Metalworking",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:breakers",
+        "categoryId": "industrial-tools",
+        "slug": "breakers",
+        "name": "Breakers",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:spanners-and-wrenches",
+        "categoryId": "industrial-tools",
+        "slug": "spanners-and-wrenches",
+        "name": "Spanners and Wrenches",
+        "family": "Manual tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:impact-wrenches",
+        "categoryId": "industrial-tools",
+        "slug": "impact-wrenches",
+        "name": "Impact Wrenches",
+        "family": "Powered hand tools",
+        "status": "approved"
+      },
+      {
+        "id": "industrial-tools:multitools",
+        "categoryId": "industrial-tools",
+        "slug": "multitools",
+        "name": "Multitools",
+        "family": "Manual tools",
+        "status": "approved"
+      }
+    ]
+  },
+  {
+    "id": "mobile-breathing-air-systems",
+    "slug": "mobile-breathing-air-systems",
+    "name": "Mobile Breathing-Air Systems",
+    "description": "Portable breathing-air equipment families from the historical catalogue.",
+    "family": "Specialist equipment",
+    "film": "mobile-breathing-air-systems",
+    "shot": "slow lateral reveal of a mobile air cart and its cylinders",
+    "order": 18,
+    "status": "approved",
+    "subtypes": [
+      {
+        "id": "mobile-breathing-air-systems:mobile-air-trailer-responder",
+        "categoryId": "mobile-breathing-air-systems",
+        "slug": "mobile-air-trailer-responder",
+        "name": "Mobile Air Trailer Responder",
+        "status": "approved"
+      },
+      {
+        "id": "mobile-breathing-air-systems:mobile-air-trailer-star70-delux",
+        "categoryId": "mobile-breathing-air-systems",
+        "slug": "mobile-air-trailer-star70-delux",
+        "name": "Mobile Air Trailer STAR70 DELUX",
+        "status": "approved"
+      },
+      {
+        "id": "mobile-breathing-air-systems:air-cart-with-regulator",
+        "categoryId": "mobile-breathing-air-systems",
+        "slug": "air-cart-with-regulator",
+        "name": "Air Cart with Regulator",
+        "status": "approved"
+      },
+      {
+        "id": "mobile-breathing-air-systems:mobile-air-trailer-tcomite",
+        "categoryId": "mobile-breathing-air-systems",
+        "slug": "mobile-air-trailer-tcomite",
+        "name": "Mobile Air Trailer TCOMITE",
+        "status": "approved"
+      },
+      {
+        "id": "mobile-breathing-air-systems:mobile-slide-in-6000-psi-cascade-system",
+        "categoryId": "mobile-breathing-air-systems",
+        "slug": "mobile-slide-in-6000-psi-cascade-system",
+        "name": "Mobile Slide-in 6000 PSI Cascade System",
+        "status": "approved"
+      },
+      {
+        "id": "mobile-breathing-air-systems:5000-psi-diesel-driven-breathing-air-compressors",
+        "categoryId": "mobile-breathing-air-systems",
+        "slug": "5000-psi-diesel-driven-breathing-air-compressors",
+        "name": "5000 PSI Diesel-Driven Breathing-Air Compressors",
+        "status": "approved"
+      }
+    ]
+  }
+]

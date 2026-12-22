@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 176" role="img" aria-labelledby="title desc">
+  <title id="title">Baduz Ltd</title><desc id="desc">Blue Baduz wordmark with the blue and grey BZ symbol.</desc>
+  <rect width="520" height="176" fill="#fff" fill-opacity="0"/>
+  <g fill="#0876B9" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="8" y="91" font-size="78" letter-spacing="-2">Baduz</text>
+    <text x="8" y="158" font-size="70" letter-spacing="-2">Ltd</text>
+    <path d="M309 4h35v47c13-12 29-18 48-18 42 0 72 31 72 73s-30 72-72 72c-19 0-35-6-48-18v13h-35V4zm73 141c22 0 37-16 37-39s-15-39-37-39-38 16-38 39 16 39 38 39z"/>
+    <path d="M459 37h52v29l-54 77h55v31h-104v-28l54-78h-53V37z"/>
+  </g>
+  <path d="M230 108c28-16 52-13 70 8 12 15 12 30 0 42-11 12-28 17-50 13-13-2-25-8-35-17 8 1 18-1 28-7 12-7 15-17 9-27-5-8-13-12-22-12z" fill="#B7B9BB"/>
+</svg>
